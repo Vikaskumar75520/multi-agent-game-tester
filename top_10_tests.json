@@ -1,0 +1,52 @@
+[
+    {
+        "id": 6,
+        "description": "Verify restart button resets game",
+        "category": "restart"
+    },
+    {
+        "id": 18,
+        "description": "Verify score resets on new game",
+        "category": "score"
+    },
+    {
+        "id": 19,
+        "description": "Verify level restart works",
+        "category": "restart"
+    },
+    {
+        "id": 1,
+        "description": "Verify game loads successfully",
+        "category": "ui"
+    },
+    {
+        "id": 2,
+        "description": "Verify puzzle grid is visible",
+        "category": "gameplay"
+    },
+    {
+        "id": 4,
+        "description": "Verify correct match increases score",
+        "category": "score"
+    },
+    {
+        "id": 7,
+        "description": "Verify level completion advances stage",
+        "category": "levels"
+    },
+    {
+        "id": 9,
+        "description": "Verify game over screen appears",
+        "category": "gameplay"
+    },
+    {
+        "id": 10,
+        "description": "Verify UI is responsive",
+        "category": "ui"
+    },
+    {
+        "id": 12,
+        "description": "Verify score persists during session",
+        "category": "score"
+    }
+]

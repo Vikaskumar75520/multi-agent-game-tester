@@ -1,0 +1,126 @@
+{
+    "executed_at": "2026-02-07T09:11:06.874153",
+    "total_tests": 20,
+    "results": [
+        {
+            "test_id": 1,
+            "description": "Verify game loads successfully",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_1.png"
+        },
+        {
+            "test_id": 2,
+            "description": "Verify puzzle grid is visible",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_2.png"
+        },
+        {
+            "test_id": 3,
+            "description": "Verify numbers can be selected",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_3.png"
+        },
+        {
+            "test_id": 4,
+            "description": "Verify correct match increases score",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_4.png"
+        },
+        {
+            "test_id": 5,
+            "description": "Verify incorrect match shows feedback",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_5.png"
+        },
+        {
+            "test_id": 6,
+            "description": "Verify restart button resets game",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_6.png"
+        },
+        {
+            "test_id": 7,
+            "description": "Verify level completion advances stage",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_7.png"
+        },
+        {
+            "test_id": 8,
+            "description": "Verify timer countdown works",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_8.png"
+        },
+        {
+            "test_id": 9,
+            "description": "Verify game over screen appears",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_9.png"
+        },
+        {
+            "test_id": 10,
+            "description": "Verify UI is responsive",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_10.png"
+        },
+        {
+            "test_id": 11,
+            "description": "Verify multiple rounds can be played",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_11.png"
+        },
+        {
+            "test_id": 12,
+            "description": "Verify score persists during session",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_12.png"
+        },
+        {
+            "test_id": 13,
+            "description": "Verify invalid input is ignored",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_13.png"
+        },
+        {
+            "test_id": 14,
+            "description": "Verify sound toggle works",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_14.png"
+        },
+        {
+            "test_id": 15,
+            "description": "Verify hints work if available",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_15.png"
+        },
+        {
+            "test_id": 16,
+            "description": "Verify pause/resume works",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_16.png"
+        },
+        {
+            "test_id": 17,
+            "description": "Verify game does not freeze on fast clicks",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_17.png"
+        },
+        {
+            "test_id": 18,
+            "description": "Verify score resets on new game",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_18.png"
+        },
+        {
+            "test_id": 19,
+            "description": "Verify level restart works",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_19.png"
+        },
+        {
+            "test_id": 20,
+            "description": "Verify game handles rapid inputs gracefully",
+            "status": "PASS",
+            "evidence": "reports/screenshots/test_20.png"
+        }
+    ]
+}

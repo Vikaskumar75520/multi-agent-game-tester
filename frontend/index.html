@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi-Agent Game Tester</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+        button {
+            padding: 12px 20px;
+            margin-right: 10px;
+            font-size: 16px;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Multi-Agent Game Tester POC</h1>
+
+<button onclick="plan()">Generate Test Plan</button>
+<button onclick="run()">Run Tests</button>
+
+<pre id="output">Output will appear here...</pre>
+
+<script>
+async function plan() {
+    const res = await fetch("http://127.0.0.1:8000/plan", { method: "POST" });
+    const data = await res.json();
+    document.getElementById("output").textContent =
+        JSON.stringify(data, null, 2);
+}
+
+async function run() {
+    const res = await fetch("http://127.0.0.1:8000/run", { method: "POST" });
+    const data = await res.json();
+    document.getElementById("output").textContent =
+        JSON.stringify(data, null, 2);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "TC01",
+    "description": "Click New Game button",
+    "action": "new_game"
+  },
+  {
+    "id": "TC02",
+    "description": "Verify score is visible",
+    "action": "check_score"
+  }
+]
